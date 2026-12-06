@@ -1,0 +1,13 @@
+{
+  "name": "grain-raiders-relay",
+  "version": "1.0.0",
+  "description": "Room-code relay server for Grain Raiders online play (web and Godot versions). No dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
